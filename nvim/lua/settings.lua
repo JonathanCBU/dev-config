@@ -119,3 +119,6 @@ vim.api.nvim_create_autocmd("TermOpen", {
 -- lsp logging setting
 -- set to debug if needed for debugging your lsp plugin/servers
 vim.lsp.set_log_level("off")
+
+-- filetype mappings
+vim.filetype.add({ extension = { tf = "terraform", tfvars = "terraform" } })
