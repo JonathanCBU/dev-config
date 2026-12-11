@@ -41,6 +41,8 @@ return {
 
 			toml = { "taplo" },
 
+			make = { "bake" },
+
 			terraform = { "terraform_fmt" },
 			["terraform-vars"] = { "terraform_fmt" },
 		},

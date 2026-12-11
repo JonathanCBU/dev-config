@@ -159,6 +159,9 @@ return {
 
 				-- C/C++
 				"clangd",
+
+				-- Make
+				"mbake",
 			})
 			require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
 

@@ -20,6 +20,7 @@ return {
 			"c_sharp",
 			"terraform",
 			"hcl",
+			"make",
 		},
 		auto_install = true,
 		highlight = {
